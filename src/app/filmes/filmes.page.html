@@ -1,0 +1,19 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Filmes</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let filme of filmes">
+      <ion-thumbnail slot="start">
+        <img [src]="filme.Poster" alt="Capa do filme" />
+      </ion-thumbnail>
+      <ion-label>
+        <h2>{{ filme.Title }}</h2>
+        <p>{{ filme.Year }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

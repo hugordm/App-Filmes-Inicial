@@ -1,27 +1,35 @@
-#container {
+.preview {
+  margin-top: 20px;
   text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+.filme {
+  margin: 15px auto;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 160px;
+  background-color: #f8f8f8;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.filme img {
+  width: 150px;
+  align-items: center;
+  height: 200px;
+  border-radius: 5px;
+  display: block;
+  margin: auto;
 }
 
-#container a {
-  text-decoration: none;
+.filme p {
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #333;
+}
+
+ion-button {
+  margin-top: 20px;
 }
